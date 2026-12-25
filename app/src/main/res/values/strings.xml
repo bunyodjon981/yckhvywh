@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Ishora</string>
+    <string name="accessibility_service_description">Ishora ilovasi telefonga tegmasdan qoʻl, koʻz va bosh ishoralari orqali ekran boʻylab sichqoncha yuritish, ilovalarni ochish, varaqlar (skroll) va tizim tugmalarini (Orqaga, Bosh ekran, Oxirgi ilovalar) bajarish uchun Accessibility xizmatidan foydalanadi. Barcha maʼlumotlar 100%% oflayn, faqat qurilmangizda qayta ishlanadi.</string>
+    <string name="notification_channel_name">Ishora boshqaruv xizmati</string>
+    <string name="notification_channel_desc">Kamera orqali real vaqtda oflayn ishora kuzatuvi ishlayotganini koʻrsatadi</string>
+    <string name="notification_title_hand">Ishora — Qoʻl boshqaruvi faol</string>
+    <string name="notification_title_eye">Ishora — Koʻz boshqaruvi faol</string>
+    <string name="notification_title_head">Ishora — Bosh boshqaruvi faol</string>
+    <string name="notification_title_auto">Ishora — Aqlli ajratish (Avto) faol</string>
+    <string name="notification_body">100%% oflayn rejim. Toʻxtatish uchun bosing.</string>
+    <string name="notification_action_stop">Toʻxtatish</string>
+    <string name="notification_action_open">Ilovani ochish</string>
+</resources>

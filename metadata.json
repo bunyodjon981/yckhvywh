@@ -1,0 +1,6 @@
+{
+  "name": "Ishora",
+  "description": "Telefonni qoʻl, koʻz va bosh ishoralari bilan oflayn holatda masofadan boshqarish ilovasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
